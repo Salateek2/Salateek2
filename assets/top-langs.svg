@@ -4,32 +4,32 @@
 <text x="20" y="32" class="t">Top languages</text>
 <text x="20" y="67" class="l">GDScript</text>
 <rect x="120" y="56" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="56" width="67.0" height="10" rx="5" fill="#478CBF"/>
-<text x="352" y="66" class="p">30.4%</text>
+<rect x="120" y="56" width="75.4" height="10" rx="5" fill="#478CBF"/>
+<text x="352" y="66" class="p">34.3%</text>
 <text x="20" y="97" class="l">Java</text>
 <rect x="120" y="86" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="86" width="46.0" height="10" rx="5" fill="#ED8B00"/>
-<text x="352" y="96" class="p">20.9%</text>
-<text x="20" y="127" class="l">JavaScript</text>
+<rect x="120" y="86" width="51.9" height="10" rx="5" fill="#ED8B00"/>
+<text x="352" y="96" class="p">23.6%</text>
+<text x="20" y="127" class="l">C#</text>
 <rect x="120" y="116" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="116" width="41.7" height="10" rx="5" fill="#F7DF1E"/>
-<text x="352" y="126" class="p">19.0%</text>
-<text x="20" y="157" class="l">C#</text>
+<rect x="120" y="116" width="46.7" height="10" rx="5" fill="#9B4F96"/>
+<text x="352" y="126" class="p">21.2%</text>
+<text x="20" y="157" class="l">JavaScript</text>
 <rect x="120" y="146" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="146" width="41.5" height="10" rx="5" fill="#9B4F96"/>
-<text x="352" y="156" class="p">18.9%</text>
+<rect x="120" y="146" width="21.0" height="10" rx="5" fill="#F7DF1E"/>
+<text x="352" y="156" class="p">9.5%</text>
 <text x="20" y="187" class="l">CSS</text>
 <rect x="120" y="176" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="176" width="11.2" height="10" rx="5" fill="#663399"/>
-<text x="352" y="186" class="p">5.1%</text>
+<rect x="120" y="176" width="10.9" height="10" rx="5" fill="#663399"/>
+<text x="352" y="186" class="p">4.9%</text>
 <text x="20" y="217" class="l">Python</text>
 <rect x="120" y="206" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="206" width="9.2" height="10" rx="5" fill="#3776AB"/>
-<text x="352" y="216" class="p">4.2%</text>
+<rect x="120" y="206" width="10.3" height="10" rx="5" fill="#3776AB"/>
+<text x="352" y="216" class="p">4.7%</text>
 <text x="20" y="247" class="l">HTML</text>
 <rect x="120" y="236" width="220" height="10" rx="5" fill="#21262d"/>
 <rect x="120" y="236" width="4.0" height="10" rx="5" fill="#E34C26"/>
-<text x="352" y="246" class="p">1.5%</text>
+<text x="352" y="246" class="p">1.6%</text>
 <text x="20" y="277" class="l">GDShader</text>
 <rect x="120" y="266" width="220" height="10" rx="5" fill="#21262d"/>
 <rect x="120" y="266" width="4.0" height="10" rx="5" fill="#9CA3AF"/>
