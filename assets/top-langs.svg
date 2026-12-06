@@ -4,28 +4,28 @@
 <text x="20" y="32" class="t">Top languages</text>
 <text x="20" y="67" class="l">GDScript</text>
 <rect x="120" y="56" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="56" width="73.7" height="10" rx="5" fill="#478CBF"/>
-<text x="352" y="66" class="p">33.5%</text>
+<rect x="120" y="56" width="72.5" height="10" rx="5" fill="#478CBF"/>
+<text x="352" y="66" class="p">32.9%</text>
 <text x="20" y="97" class="l">Java</text>
 <rect x="120" y="86" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="86" width="55.7" height="10" rx="5" fill="#ED8B00"/>
-<text x="352" y="96" class="p">25.3%</text>
+<rect x="120" y="86" width="58.5" height="10" rx="5" fill="#ED8B00"/>
+<text x="352" y="96" class="p">26.6%</text>
 <text x="20" y="127" class="l">C#</text>
 <rect x="120" y="116" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="116" width="45.7" height="10" rx="5" fill="#9B4F96"/>
-<text x="352" y="126" class="p">20.8%</text>
+<rect x="120" y="116" width="44.9" height="10" rx="5" fill="#9B4F96"/>
+<text x="352" y="126" class="p">20.4%</text>
 <text x="20" y="157" class="l">JavaScript</text>
 <rect x="120" y="146" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="146" width="20.5" height="10" rx="5" fill="#F7DF1E"/>
-<text x="352" y="156" class="p">9.3%</text>
+<rect x="120" y="146" width="20.1" height="10" rx="5" fill="#F7DF1E"/>
+<text x="352" y="156" class="p">9.2%</text>
 <text x="20" y="187" class="l">CSS</text>
 <rect x="120" y="176" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="176" width="10.6" height="10" rx="5" fill="#663399"/>
-<text x="352" y="186" class="p">4.8%</text>
+<rect x="120" y="176" width="10.4" height="10" rx="5" fill="#663399"/>
+<text x="352" y="186" class="p">4.7%</text>
 <text x="20" y="217" class="l">Python</text>
 <rect x="120" y="206" width="220" height="10" rx="5" fill="#21262d"/>
-<rect x="120" y="206" width="10.1" height="10" rx="5" fill="#3776AB"/>
-<text x="352" y="216" class="p">4.6%</text>
+<rect x="120" y="206" width="9.9" height="10" rx="5" fill="#3776AB"/>
+<text x="352" y="216" class="p">4.5%</text>
 <text x="20" y="247" class="l">HTML</text>
 <rect x="120" y="236" width="220" height="10" rx="5" fill="#21262d"/>
 <rect x="120" y="236" width="4.0" height="10" rx="5" fill="#E34C26"/>
