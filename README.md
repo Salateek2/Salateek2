@@ -27,7 +27,7 @@ I like turning ideas into working software, from mobile games to browser apps. I
 
 **🌍 [SmallWorld](https://github.com/Salateek2/SmallWorld)** — A cozy 2D pixel-art RPG built in Godot with GDScript. Mystery story where you wash ashore and uncover the island's secrets, with a procedurally generated map, gradual progression and new places to discover. *In development.*
 
-**🐟 [Fish Tank](https://github.com/Salateek2/FishTank)** — A 3D "eat smaller fish and grow" game built in Unity with C#. Low-poly underwater world where you start small and work your way up the food chain. [Play it in your browser](https://salateek2.github.io/FishTank/). *In development, planned as a free release.*
+**🐟 [Fish Tank](https://github.com/Salateek2/FishTank)** — A 3D "eat smaller fish and grow" game built in Unity with C#. Low-poly underwater world where you start small and work your way up the food chain. [Play it in your browser](https://salateek2.github.io/FishTank/). 
 
 **🪐 [OrbitConquer](https://github.com/Salateek2/OrbitConquer)** — A Xonix/Qix-style territory-capture game for Android, written in Java. Carve paths across the grid, claim regions, and avoid enemies that threaten your trail. Originally written in 2019 and fully rewritten with a modern architecture (single Activity + Fragments + Navigation, SurfaceView game loop), three enemy types, bonuses and multiple levels. *Headed for Google Play.*
 
