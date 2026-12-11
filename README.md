@@ -31,7 +31,7 @@ I like turning ideas into working software, from mobile games to browser apps. I
 
 **🪐 [OrbitConquer](https://github.com/Salateek2/OrbitConquer)** — A Xonix/Qix-style territory-capture game for Android, written in Java. Carve paths across the grid, claim regions, and avoid enemies that threaten your trail. Originally written in 2019 and fully rewritten with a modern architecture (single Activity + Fragments + Navigation, SurfaceView game loop), three enemy types, bonuses and multiple levels. *Headed for Google Play.*
 
-**🏨 [Hotel Simulator](https://github.com/Salateek2/HotelSimulation)** — An Android management sim built in Java (Android Studio). Handle guest check-in/out, staff, room building, finances, and random events. Clean layered architecture (model / repository / service / viewmodel / ui) with EventBus. *In development, headed for Google Play.*
+**🏨 [Hotel Simulator](https://github.com/Salateek2/HotelSimulation)** — An Android management sim built in Java (Android Studio). Handle guest check-in/out, staff, room building, finances, and random events. Clean layered architecture (model / repository / service / viewmodel / ui) with EventBus. *In development*
 
 **📖 [StoryForge](https://github.com/Salateek2/Storyforge)** — A browser-based writing tool for fiction authors, built with Vite + React. Chapter tabs, character notes, live word count and reading time, auto-save, and customizable themes. Everything runs client-side.
 
