@@ -2,7 +2,7 @@
 
 🎓 Computer Science graduate • 🎮 Building games and apps for Android, desktop and the web
 
-I like turning ideas into working software, from mobile games to browser apps. I'm currently building games in three different engines and stacks: Java on Android, Unity with C#, and Godot with GDScript.
+I spend most of my time on playable prototypes, simulation games, and lightweight web apps—currently working across Java on Android, Unity with C#, and Godot with GDScript.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/michal-rabinovich-3752b4191/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://salateek2.github.io/)
