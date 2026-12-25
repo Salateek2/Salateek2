@@ -49,6 +49,3 @@ I spend most of my time on playable prototypes, simulation games, and lightweigh
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Salateek2/Salateek2/output/github-snake-dark.svg" />
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Salateek2/Salateek2/output/github-snake.svg" />
 </picture>
-Portfolio button: it sits right after LinkedIn on its own line, so the two badges render side by side. I picked orange so it stands out from LinkedIn’s blue.
-Fish Tank: I also added a “Play it in your browser” link to the WebGL build, since it’s live. Delete it if you’d rather not have it.
-Repo names: I used the names exactly as you gave them (HotelSimulation, Storyforge). The display names in the README stay “Hotel Simulator” and “StoryForge”.
