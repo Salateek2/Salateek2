@@ -23,7 +23,7 @@ I spend most of my time on playable prototypes, simulation games, and lightweigh
 
 ---
 
-### 🚀 Featured projects
+### 🚀 Featured projects!
 
 **🌍 [SmallWorld](https://github.com/Salateek2/SmallWorld)** — A cozy 2D pixel-art RPG built in Godot with GDScript. Mystery story where you wash ashore and uncover the island's secrets, with a procedurally generated map, gradual progression and new places to discover. *In development.*
 
