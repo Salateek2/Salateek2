@@ -1,6 +1,6 @@
 # Hi, I'm Michal 👋
 
-🎓 Computer Science graduate • 🎮 Building games and apps for Android, desktop and the web
+🎓 Computer Science graduate • 🎮 Building games, apps for Android, desktop and the web
 
 I spend most of my time on playable prototypes, simulation games, and lightweight web apps—currently working across Java on Android, Unity with C#, and Godot with GDScript.
 
@@ -49,3 +49,5 @@ I spend most of my time on playable prototypes, simulation games, and lightweigh
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Salateek2/Salateek2/output/github-snake-dark.svg" />
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Salateek2/Salateek2/output/github-snake.svg" />
 </picture>
+
+Feel free to contact
